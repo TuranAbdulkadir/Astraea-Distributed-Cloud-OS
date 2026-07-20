@@ -1,0 +1,5 @@
+astraea
+*.exe
+.vscode/
+.idea/
+.DS_Store
